@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+: "${AOC_SESSION:?Set AOC_SESSION in the repository .env}"
+exec curl --cookie "session=${AOC_SESSION}" "$@"
