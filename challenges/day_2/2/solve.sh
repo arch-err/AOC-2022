@@ -10,5 +10,3 @@ aocurl -s https://adventofcode.com/2022/day/2/input |
     paste -sd'+' |
     bc
 
-
-

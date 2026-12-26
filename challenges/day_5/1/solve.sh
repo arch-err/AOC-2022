@@ -1,7 +1,5 @@
 #!/usr/bin/env bash
 
-
-
 rm i
 mkfifo i
 
